@@ -1,0 +1,8 @@
+-- UP
+CREATE TABLE IF NOT EXISTS schema_versions (
+  version INTEGER PRIMARY KEY,
+  applied_at TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+-- DOWN
+DROP TABLE IF EXISTS schema_versions;
